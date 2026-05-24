@@ -1,0 +1,80 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+#pageHeader {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#pageHeader h1 {
+    font-size: 28px;
+}
+
+#pageHeader p {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+#searchWrapper {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#search-input {
+    width: 80%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #555;
+    background-color: #2a2a2a;
+    color: white;
+}
+
+#btnCari {
+    padding: 10px 16px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#suggestionBox {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 80%;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    z-index: 999;
+}
+
+.suggestion-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 12px;
+    cursor: pointer;
+    color: #dddddd;
+}
+
+.suggestion-item:hover {
+    background-color: #3a3a3a;
+}
+
+.btn-del {
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-del:hover {
+    color: red;
+}

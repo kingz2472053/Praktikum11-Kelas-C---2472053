@@ -1,0 +1,68 @@
+body {
+    background-color: #ecf0f1;
+}
+
+h3 {
+    text-align: center;
+}
+
+#btnWrapper {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#btnTambah {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#emptyState {
+    text-align: center;
+    color: #7f8c8d;
+}
+
+#etalase {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+}
+
+.card img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: contain;
+}
+
+.card .judul {
+    font-weight: bold;
+    color: black;
+    max-height: 40px;
+    overflow: hidden;
+}
+
+.card .harga {
+    font-weight: bold;
+    color: orange;
+}
+
+.btnHapus {
+    width: 100%;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.btnHapus:hover {
+    background-color: darkred;
+}
